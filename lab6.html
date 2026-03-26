@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>To do list</title>
+
+</head>
+<body>
+<input type ="text" name = "todo" id = "toDo" placeholder ="enter your task">
+<button id = "addbtn">Add Task</button>
+<ol id = "todoList">
+</ol>
+<script>
+	let addbtn = document.getElementById('addbtn');
+	addbtn.addEventListener('click', function(){
+	let todo = document.getElementById('toDo').value;
+	let newList = document.createElement('li');
+	newList.textContent = todo;
+	todoList.appendChild(newList);
+	});
+</script>
+</body>
+</html>
